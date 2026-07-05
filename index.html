@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pago - Panel de Cuentas</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tu CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-content">
+                <h1>
+                    <i class="fas fa-wallet"></i> 
+                    Mi Pago
+                </h1>
+                <p class="subtitle">Tus cuentas bancarias para transferencias</p>
+                <div class="date-badge">
+                    <i class="far fa-calendar-alt"></i>
+                    <span id="currentDate"></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+            <!-- ======================================== -->
+            <!-- SECCIÓN: MENSAJERÍA Y LLAMADAS -->
+            <!-- ======================================== -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-comments"></i> Contactos Rápidos
+                </h2>
+                <div class="grid-cards">
+                    <!-- WhatsApp -->
+                    <div class="card" data-action="whatsapp" data-phone="+1 8295515264" data-message="Hola, vengo desde Mi Pago">
+                        <div class="card-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3>WhatsApp</h3>
+                            <p>Enviar mensaje</p>
+                            <span class="badge">Abrir app</span>
+                        </div>
+                        <i class="fas fa-chevron-right card-arrow"></i>
+                    </div>
+
+                    <!-- Telegram -->
+                    <div class="card" data-action="telegram" data-username="JFriasSystems" data-message="Hola desde Mi Pago">
+                        <div class="card-icon telegram">
+                            <i class="fab fa-telegram-plane"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3>Telegram</h3>
+                            <p>Enviar mensaje</p>
+                            <span class="badge">Abrir app</span>
+                        </div>
+                        <i class="fas fa-chevron-right card-arrow"></i>
+                    </div>
+
+                    <!-- Llamada -->
+                    <div class="card" data-action="call" data-phone="+1 8295515264">
+                        <div class="card-icon call">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3>Llamada Telefónica</h3>
+                            <p>Llamar ahora</p>
+                            <span class="badge">Abrir app</span>
+                        </div>
+                        <i class="fas fa-chevron-right card-arrow"></i>
+                    </div>
+
+                    <!-- Correo -->
+                    <div class="card" data-action="mail" data-email="jfrias@empresa.com" data-subject="Transferencia" data-body="Hola, te envío mis datos para la transferencia:">
+                        <div class="card-icon mail">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3>Correo Electrónico</h3>
+                            <p>Enviar datos de cuenta</p>
+                            <span class="badge">Abrir app</span>
+                        </div>
+                        <i class="fas fa-chevron-right card-arrow"></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================== -->
+            <!-- SECCIÓN: MIS CUENTAS BANCARIAS -->
+            <!-- ======================================== -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-university"></i> Mis Cuentas Bancarias
+                </h2>
+                <div class="grid-cards">
+                    <!-- Banco Popular -->
+                    <div class="card cuenta" data-banco="popular">
+                        <div class="card-header">
+                            <div class="card-icon logo-banco">
+                                <img src="Recurso/img/banco_popular-01.png" alt="Banco Popular">
+                            </div>
+                            <div class="card-info">
+                                <h3>Banco Popular</h3>
+                            </div>
+                        </div>
+                        <div class="account-details">
+                              <div class="detail-row">
+                                <span class="label">Nombre:</span>
+                                <span class="value" id="cuenta-bhd">Julio Bautista Frias Guzman</span>
+                                <button class="copy-btn" data-copy="cuenta-bhd">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+
+
+
+
+                            <div class="detail-row">
+                                <span class="label">Cuenta:</span>
+                                <span class="value" id="cuenta-popular">822622981</span>
+                                <button class="copy-btn" data-copy="cuenta-popular">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Cédula:</span>
+                                <span class="value" id="cedula-popular">402-4288485-2</span>
+                                <button class="copy-btn" data-copy="cedula-popular">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Tipo:</span>
+                                <span class="value" style="font-family: 'Inter', sans-serif; font-weight: 400;">Cuenta de Ahorro</span>
+                            </div>
+                        </div>
+                        <span class="badge">💳 Activa</span>
+                    </div>
+
+
+
+
+
+                    <!-- Banreservas -->
+                    <div class="card cuenta" data-banco="banreservas">
+                        <div class="card-header">
+                            <div class="card-icon logo-banco">
+                                <img src="Recurso/img/banreservas_800.png" alt="Banreservas">
+                            </div>
+                            <div class="card-info">
+                                <h3>Banreservas</h3>
+                            </div>
+                        </div>
+                        <div class="account-details">
+                            <div class="detail-row">
+                                  <div class="detail-row">
+                                <span class="label">Nombre:</span>
+                                <span class="value" id="cuenta-bhd">Julio Bautista Frias Guzman</span>
+                                <button class="copy-btn" data-copy="cuenta-bhd">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+
+
+                                <span class="label">Cuenta:</span>
+                                <span class="value" id="cuenta-banreservas">9608944575</span>
+                                <button class="copy-btn" data-copy="cuenta-banreservas">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Cédula:</span>
+                                <span class="value" id="cedula-banreservas">402-4288485-2</span>
+                                <button class="copy-btn" data-copy="cedula-banreservas">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Tipo:</span>
+                                <span class="value" style="font-family: 'Inter', sans-serif; font-weight: 400;">Cuenta de ahorro</span>
+                            </div>
+                        </div>
+                        <span class="badge">🏦 Activa</span>
+                    </div>
+
+
+
+
+                    <!-- Qik -->
+                    <div class="card cuenta" data-banco="qik">
+                        <div class="card-header">
+                            <div class="card-icon logo-banco">
+                                <img src="Recurso/img/Logo_Qik.png" alt="Qik">
+                            </div>
+                            <div class="card-info">
+                                <h3>Qik</h3>
+                            </div>
+                        </div>
+                        <div class="account-details">
+                              <div class="detail-row">
+                                <span class="label">Nombre:</span>
+                                <span class="value" id="cuenta-bhd">Julio Bautista Frias Guzman</span>
+                                <button class="copy-btn" data-copy="cuenta-bhd">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+
+
+
+                            <div class="detail-row">
+                                <span class="label">Teléfono:</span>
+                                <span class="value" id="cuenta-qik">+1 829 551 5264</span>
+                                <button class="copy-btn" data-copy="cuenta-qik">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Cuenta:</span>
+                                <span class="value" id="cedula-qik">1007699488</span>
+                                <button class="copy-btn" data-copy="cedula-qik">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Tipo:</span>
+                                <span class="value" style="font-family: 'Inter', sans-serif; font-weight: 400;">Monedero Móvil</span>
+                            </div>
+                        </div>
+                        <span class="badge">📱 Activa</span>
+                    </div>
+
+
+
+
+
+
+                    <!-- BHD -->
+                    <div class="card cuenta" data-banco="bhd">
+                        <div class="card-header">
+                            <div class="card-icon logo-banco">
+                                <img src="Recurso/img/logo-bhd-320x200-1.png" alt="BHD">
+                            </div>
+                            <div class="card-info">
+                                <h3>BHD</h3>
+                            </div>
+                        </div>
+                        <div class="account-details">
+                            <div class="detail-row">
+                                <span class="label">Nombre:</span>
+                                <span class="value" id="cuenta-bhd">Julio Bautista Frias Guzman</span>
+                                <button class="copy-btn" data-copy="cuenta-bhd">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+
+
+
+
+                            <div class="detail-row">
+                                <span class="label">Cuenta:</span>
+                                <span class="value" id="cuenta-bhd">39295020013</span>
+                                <button class="copy-btn" data-copy="cuenta-bhd">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Cédula:</span>
+                                <span class="value" id="cedula-bhd">402-4288485-2</span>
+                                <button class="copy-btn" data-copy="cedula-bhd">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">Tipo:</span>
+                                <span class="value" style="font-family: 'Inter', sans-serif; font-weight: 400;">Cuenta de corriente</span>
+                            </div>
+                        </div>
+                        <span class="badge">💳 Activa</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>
+                <i class="fas fa-shield-alt"></i> 
+                Mi Pago - Panel de Cuentas v1.0
+            </p>
+            <p class="footer-note">
+                Haz clic en el icono de copiar 📋 para copiar los datos de tus cuentas
+            </p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>
